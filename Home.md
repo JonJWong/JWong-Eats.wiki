@@ -1,6 +1,6 @@
 Welcome to the JWong-Eats wiki!
 
-#JWong-Eats Proposal
+# JWong-Eats Proposal
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
