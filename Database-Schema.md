@@ -23,3 +23,13 @@
 | `menu_id`     | integer   | not_null, indexed, unique, foreign key |
 | `created_at`  | datetime  | not null                               |
 | `updated_at`  | datetime  | not null                               |
+
+## 'menus'
+
+| column name   | data type | details                                |
+|---------------|-----------|----------------------------------------|
+| id            | integer   | not null, primary key                  |
+| restaurant_id | integer   | not null. indexed, unique, foreign key |
+| menu_id       | integer   | not null, indexed, unique, foreign key |
+| created_at    | datetime  | not null                               |
+| updated_at    | datetime  | not null                               |
