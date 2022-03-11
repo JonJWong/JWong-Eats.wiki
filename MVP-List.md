@@ -12,7 +12,7 @@ Welcome to the JWong-Eats wiki!
 - Address info of restaurants will be shown based on the information received.
 ### 4. __Restaurant search__
 - Users will be able to search through restaurants in which they can order food from.
-### 5. __Shopping cart to place food for order*
+### 5. __Shopping cart to place food for order__
 - Users will be able to store their food in a cart, which will be processed at checkout.
 - Within this cart, they will be able to modify items that they have already added. (Quantity, remove item)
 - They will also be able to check-out from this cart.
