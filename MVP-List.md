@@ -1,5 +1,3 @@
-Welcome to the JWong-Eats wiki!
-
 # MVPs
 ### 1. __Hosting on Heroku__
 
