@@ -11,3 +11,15 @@
 | `session_token`   | string    | not_null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
+## `restaurants`
+
+| column name        | data type | details                   |
+|--------------------|-----------|---------------------------|
+| `id`                 | integer   | not null, primary key     |
+| `restaurant_name`    | string    | not null. indexed, unique |
+| `restaurant_address` | string    | not null, indexed, unique |
+| `restaurant_rating`  | float     |                           |
+| `restaurant_menu_id` | integer   | not_null, indexed, unique |
+| `created_at`         | datetime  | not null                  |
+| `updated_at`         | datetime  | not null                  |
