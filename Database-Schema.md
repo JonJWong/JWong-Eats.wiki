@@ -14,12 +14,12 @@
 
 ## `restaurants`
 
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| `id`          | integer   | not null, primary key     |
-| `name`        | string    | not null. indexed, unique |
-| `address`     | string    | not null, indexed, unique |
-| `rating`      | float     |                           |
-| `menu_id`     | integer   | not_null, indexed, unique |
-| `created_at`  | datetime  | not null                  |
-| `updated_at`  | datetime  | not null                  |
+| column name | data type | details                                  |
+|-------------|-----------|------------------------------------------|
+| `id`          | integer   | not null, primary key                  |
+| `name`        | string    | not null. indexed, unique.             |
+| `address`     | string    | not null, indexed, unique              |
+| `rating`      | float     |                                        |
+| `menu_id`     | integer   | not_null, indexed, unique, foreign key |
+| `created_at`  | datetime  | not null                               |
+| `updated_at`  | datetime  | not null                               |
