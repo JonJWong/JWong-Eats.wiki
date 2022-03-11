@@ -4,4 +4,7 @@ Welcome to the JWong-Eats wiki!
 - Hosting on Heroku
 - User Authentication
 - Production README
-- 4 more here
+- Google Maps integration
+- Shopping cart to place food for order
+- List of restaurants to order food from, as well as menus
+- Restaurant search
