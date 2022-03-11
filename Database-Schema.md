@@ -24,7 +24,7 @@
 | `created_at`  | datetime  | not null                               |
 | `updated_at`  | datetime  | not null                               |
 
-## 'menus'
+## `menus`
 
 | column name   | data type | details                                |
 |---------------|-----------|----------------------------------------|
@@ -33,3 +33,13 @@
 | `menu_id`       | integer   | not null, indexed, unique, foreign key |
 | `created_at`    | datetime  | not null                               |
 | `updated_at`    | datetime  | not null                               |
+
+## `menu-items`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| `id`          | integer   | not null, primary key     |
+| `item_name`   | string    | not null. indexed, unique |
+| `item_price`  | float     | not null, indexed, unique |
+| `created_at`  | datetime  | not null                  |
+| `updated_at`  | datetime  | not null                  |
