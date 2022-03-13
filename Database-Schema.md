@@ -58,7 +58,7 @@
 | `id`          | integer   | not null, primary key     |
 | `item_name`   | string    | not null. indexed, unique |
 | `item_price`  | float     | not null, indexed, unique |
-| `menu_id`.    | integer   | not null, foreign key     |
+| `menu_id`     | integer   | not null, foreign key     |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
