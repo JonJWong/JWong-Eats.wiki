@@ -40,7 +40,44 @@
         rating: 4.3,
         menu_id: 3
       }
-    }
+    },
+    menus: {
+      1: {
+        id: 1,
+        restaurant_id: 1,
+        menu_id: 1,
+      },
+      2: {
+        id: 2,
+        restaurant_id: 2,
+        menu_id: 2,
+      },
+      3: {
+        id: 3,
+        restaurant_id: 3,
+        menu_id: 3,
+      }
+    },
+    menu-items: {
+      1: {
+        id: 1,
+        item_name: 'Pepperoni Pizza',
+        item_price: '14.99',
+        menu_id: 1,
+      },
+      2: {
+        id: 2,
+        item_name: 'Steak Taco',
+        item_price: '2.99',
+        menu_id: 2,
+      },
+      3: {
+        id: 3,
+        item_name: 'Fountain Soda',
+        item_price: '1.99',
+        menu_id: 3,
+      }
+    },
   }
 }
 ```
