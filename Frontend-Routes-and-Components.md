@@ -1,9 +1,13 @@
 ## Frontend Routes
 - `/`
   - `feed`
+    - `RestaurantComponent`
 - `/login`
   - `NewSessionForm`
 - `/signup`
   - `NewUserForm`
 - `/cart`
   - `cartComponent`
+- `/restaurant`
+  - `restaurantMenu`
+      - `menuItem`
