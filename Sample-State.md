@@ -78,6 +78,16 @@
         menu_id: 3,
       }
     }
+    session: {
+      current_user: {
+        id: 1,
+        username: coolguy123
+      }
+      errors: {
+        login: ['Incorrect Username or Password'],
+        cart: ['Cart cannot be empty']
+      }
+    }
   }
 }
 ```
