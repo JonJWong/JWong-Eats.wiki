@@ -7,7 +7,7 @@
 - `/signup`
   - `NewUserForm`
 - `/cart`
-  - `cartComponent`
+  - `CartComponent`
 - `/restaurant`
-  - `restaurantMenu`
+  - `RestaurantMenu`
       - `menuItem`
