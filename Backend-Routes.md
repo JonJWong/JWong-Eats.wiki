@@ -18,3 +18,8 @@
 ### __`restaurants`__
 
 - `GET /api/restaurant/id` - shows restaurant page, with info and menu
+
+### __`cart`__
+
+- `GET /api/cart` - shows items in cart ready to order
+- `POST /api/cart/checkout` - submits order, persists to database
