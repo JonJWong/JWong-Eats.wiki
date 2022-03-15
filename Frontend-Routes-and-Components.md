@@ -1,3 +1,3 @@
 ## Frontend Routes
 - `/`
-    -feed
+    - `feed`
