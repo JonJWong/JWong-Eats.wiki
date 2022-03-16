@@ -8,4 +8,4 @@ Welcome to the JWong-Eats wiki!
 + [Frontend Routes and Components](frontend-routes-and-components)
 + [Backend Routes](backend-routes)
 
-<a href="http://ubereats.com" target="_blank">"Live Link!"</a>
+<a href="http://ubereats.com" target="_blank" rel="noopener noreferrer">"Live Link!"</a>
