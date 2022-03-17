@@ -51,7 +51,7 @@
 - `belongs_to menu-items`
 - Join table for `restaurants` and `menu-items`
 
-## `menu-items`
+## `menu_items`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
