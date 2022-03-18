@@ -3,9 +3,9 @@
   - `feed`
     - `RestaurantComponent`
 - `/login`
-  - `NewSessionForm`
+  - `LoginForm`
 - `/signup`
-  - `NewUserForm`
+  - `SignupForm`
 - `/cart`
   - `CartComponent`
 - `/restaurant`
