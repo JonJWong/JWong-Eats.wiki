@@ -81,7 +81,7 @@
     session: {
       currentUser: {
         id: 1,
-        username: coolguy123
+        username: 'coolguy123'
       }
       errors: {
         login: ['Incorrect Username or Password'],
