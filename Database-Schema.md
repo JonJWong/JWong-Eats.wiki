@@ -40,16 +40,13 @@
 |---------------|-----------|----------------------------------------|
 | `id`            | integer   | not null, primary key                  |
 | `restaurant_id` | integer   | not null, indexed, unique, foreign key |
-| `menu_id`       | integer   | not null, indexed, unique, foreign key |
 | `created_at`    | datetime  | not null                               |
 | `updated_at`    | datetime  | not null                               |
 
 - index on `restaurant_id: unique: true`
-- index on `menu_id: unique: true`
-- `menu_id` references `menu-items`
 - `restaurant_id` references `restaurants`
 - `belongs_to restaurant`
-- `belongs_to menu-items`
+- `has_many menu_items`
 - Join table for `restaurants` and `menu-items`
 
 ## `menu_items`
