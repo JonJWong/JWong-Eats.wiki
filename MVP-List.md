@@ -11,7 +11,7 @@
 - Location services will be available to get the User's location.
 - Address info of restaurants will be shown based on the information received.
 
-### 6. __List of restaurants to order food from, as well as menus (03/24/2022) (1-2 days)__
+### 4. __List of restaurants to order food from, as well as menus (03/24/2022) (1-2 days)__
 - Users will be able to look at a list of restaurants displayed on screen.
 - Restaurants will have star ratings, as well as a menu that can be browsed.
 
@@ -20,7 +20,7 @@
 - Within this cart, they will be able to modify items that they have already added. (Quantity, remove item)
 - They will also be able to check-out from this cart.
 
-### 4. __Restaurant search (03/28/2022) (1 day)__
+### 6. __Restaurant search (03/28/2022) (1 day)__
 - Users will be able to search through restaurants in which they can order food from.
 
 ### 7. __Production README (0.5 days)__
