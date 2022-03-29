@@ -1,13 +1,17 @@
 ## Frontend Routes
 - `/`
-  - `feed`
-    - `RestaurantComponent`
+  - `MainComponent`
+- `/delivery`
+  - `DeliveryContainer`
+- `/pickup`
+  - `PickupContainer`
+- `/orderhistory/:id`
+  - `OrderHistoryContainer`
+- `/restaurants/:restaurantId`
+  - `RestaurantIndexContainer`
 - `/login`
   - `LoginForm`
 - `/signup`
   - `SignupForm`
-- `/cart`
-  - `CartComponent`
-- `/restaurant`
-  - `RestaurantMenu`
-      - `menuItem`
+- `/splash`
+  - `SplashContainer`
