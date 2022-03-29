@@ -1,4 +1,3 @@
-# MVPs
 ### 1. __Hosting on Heroku (03/21/2022)__
 
 ### 2. __User Authentication (03/19/2022) (1-2 days)__ 
