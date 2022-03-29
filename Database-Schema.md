@@ -15,7 +15,7 @@
 | `updated_at`      | datetime  | not null                  |
 
 - index on `email, unique: true`
-- index on `session_token, unique: true`
+- index on `:session_token, unique: true`
 - `has_many :transactions`
 
 ## `restaurants`
@@ -34,9 +34,9 @@
 | `updated_at`   | datetime  | not null                  |
 
 - `id` references `menus`
-- index on `name: unique: true`
-- index on `address: unique: true`
-- index on `menu_id: unique: true`
+- index on `:name, unique: true`
+- index on `:address, unique: true`
+- index on `:menu_id, unique: true`
 - `has_one :menu`
 
 ## `menus`
@@ -66,8 +66,8 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-- index on `item_name: unique: true`
-- index on `item_price: unique: true`
+- index on `:item_name, unique: true`
+- index on `:item_price, unique: true`
 - `belongs_to :restaurant`
 
 ## `transactions`
