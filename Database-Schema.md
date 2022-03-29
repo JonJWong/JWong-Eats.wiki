@@ -37,7 +37,7 @@
 - index on `name: unique: true`
 - index on `address: unique: true`
 - index on `menu_id: unique: true`
-- `has_one: menu`
+- `has_one :menu`
 
 ## `menus`
 
@@ -50,8 +50,8 @@
 | `updated_at`      | datetime  | not null              |
 
 - `restaurant_id` references `restaurants`
-- `belongs_to restaurant`
-- `has_many menu_items`
+- `belongs_to :restaurant`
+- `has_many :menu_items`
 - Join table for `restaurants` and `menu-items`
 
 ## `menu_items`
@@ -68,7 +68,7 @@
 
 - index on `item_name: unique: true`
 - index on `item_price: unique: true`
-- `belongs_to restaurant`
+- `belongs_to :restaurant`
 
 ## `transactions`
 
@@ -80,7 +80,7 @@
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
-- `belongs_to user`
+- `belongs_to :user`
 
 ## `transaction_items`
 
@@ -95,4 +95,4 @@
 | `created_at`    | datetime  | not null              |
 | `updated_at`    | datetime  | not null              |
 
-- `belongs_to transaction`
+- `belongs_to :transaction`
