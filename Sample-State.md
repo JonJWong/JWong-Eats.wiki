@@ -20,7 +20,7 @@
         "price_rating": "$$",
         "hours": "11:30AM - 9:00PM",
         "id": 1,
-        "photoUrl": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbjhCIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--b2673bb0a96f1fa05232621f3818435b9a3f5b8b/sofiabanner.jpeg"
+        "photoUrl": "https://aws.url/"
       },
       "2": {
         "name": "SIGNATURZ SPORTS BAR",
@@ -39,23 +39,23 @@
         "item_price": "24.95",
         "description": "Sauteed with tomatoes, capers, gaeta olives, and anchovies & garlic",
         "id": 7,
-        "photoUrl": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcEFCIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--edefca265eb8b6e58ef74f11fb4311d1b7299163/sofiasalmon.jpeg",
-        "quantity": 1
+        "photoUrl": "https://aws.url/",
+        "quantity": 2
       },
       "57": {
         "item_name": "Smokehouse BBQ Bacon Sandwich",
         "item_price": "10.09",
         "description": "A boneless breast of chicken, marinated with a special blend of seasonings and grilled for a tender and juicy backyard-grilled taste, served on a toasted, buttered sweet yeast bun with Colby-Jack cheese, bacon hand-tossed in a brown sugar and pepper blend, and Green Leaf lettuce. Topped with zesty Smokehouse BBQ sauce.",
         "id": 57,
-        "photoUrl": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcUVCIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--2409b7b3391a939343d33b4cf417a76be3cb6768/cfabacon.jpeg",
-        "quantity": 1
+        "photoUrl": "https://aws.url/",
+        "quantity": 3
       },
       "72": {
         "item_name": "Chicken Platter",
         "item_price": "11.09",
         "description": "Platters are served with one white sauce and one red sauce. Regular platters are served with two white sauces and one red sauce.",
         "id": 72,
-        "photoUrl": "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBckFCIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--f36903d05d5f2c57fa86932e4c7f5525a1b891ef/halalchick.jpeg",
+        "photoUrl": "https://aws.url/",
         "quantity": 1
       }
     }
