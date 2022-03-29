@@ -1,4 +1,3 @@
-## Frontend Routes
 - `/`
   - `MainComponent`
 - `/delivery`
