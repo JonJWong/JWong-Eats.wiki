@@ -38,6 +38,8 @@
 - index on `:address, unique: true`
 - index on `:menu_id, unique: true`
 - `has_one :menu`
+- `has_many :menu_items, through :menu`
+- `has_one_attached :photo`
 
 ## `menus`
 
@@ -68,7 +70,8 @@
 
 - index on `:item_name, unique: true`
 - index on `:item_price, unique: true`
-- `belongs_to :restaurant`
+- `belongs_to :menu`
+- `has_one_attached :photo`
 
 ## `transactions`
 
@@ -81,6 +84,7 @@
 | `updated_at` | datetime  | not null              |
 
 - `belongs_to :user`
+- `has_many :transaction_items`
 
 ## `transaction_items`
 
@@ -95,4 +99,4 @@
 | `created_at`    | datetime  | not null              |
 | `updated_at`    | datetime  | not null              |
 
-- `belongs_to :transaction`
+- `belongs_to :order`
