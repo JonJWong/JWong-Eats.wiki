@@ -7,8 +7,9 @@
 
 ### __`users`__
 
-- `GET /api/users` - returns user profile
+- `GET /api/users/:userId` - returns user profile
 - `POST /api/users` - create an account
+- `PATCH /api/users/:userId` - update user info
 
 ### __`session`__
 
@@ -17,9 +18,9 @@
 
 ### __`restaurants`__
 
-- `GET /api/restaurant/id` - shows restaurant page, with info and menu
+- `GET /api/restaurants` - get all restaurants
+- `GET /api/restaurant/:restaurantId` - shows restaurant page, with info and menu
 
-### __`cart`__
+### __`transactions`__
 
-- `GET /api/cart` - shows items in cart ready to order
-- `POST /api/cart/checkout` - submits order, persists to database
+- `POST /api/transactions` - submits order, persists to database
